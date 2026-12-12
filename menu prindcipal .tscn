@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://d1pu0qpq46gor"]
+
+[ext_resource type="Script" uid="uid://4fpkcjqdluhi" path="res://menu_prindcipal_.gd" id="1_nh04v"]
+
+[node name="main" type="Control" unique_id=1225840854]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 12.0
+offset_top = 235.0
+offset_right = 672.0
+offset_bottom = 507.0
+script = ExtResource("1_nh04v")
+metadata/_edit_horizontal_guides_ = [-353.0]
+
+[node name="Background" type="ColorRect" parent="." unique_id=1059850663]
+layout_mode = 0
+offset_left = -16.0
+offset_top = -245.0
+offset_right = 2996.0
+offset_bottom = 1086.0
+color = Color(0, 0, 0, 1)
+
+[node name="MainMenu" type="Control" parent="." unique_id=1238611646]
+anchors_preset = 0
+offset_left = 528.0
+offset_top = 98.0
+offset_right = 1595.0
+offset_bottom = 416.0
+
+[node name="Title" type="Label" parent="MainMenu" unique_id=1452058822]
+modulate = Color(0.9131439, 0.5657287, 1, 1)
+self_modulate = Color(1, 0.72156864, 1, 1)
+texture_filter = 2
+layout_mode = 0
+offset_left = 336.00006
+offset_top = -322.99997
+offset_right = 532.391
+offset_bottom = -299.99997
+scale = Vector2(7.379751, 9.777946)
+text = "las 100 novias academia"
+
+[node name="Subtitle" type="Label" parent="MainMenu" unique_id=1584501910]
+layout_mode = 0
+offset_left = 451.0
+offset_top = -122.00001
+offset_right = 615.11707
+offset_bottom = -99.00001
+scale = Vector2(6.9174705, 7.618743)
+text = "aprende algo nuevo"
+
+[node name="SubjectsButton" type="Button" parent="MainMenu" unique_id=234647404]
+modulate = Color(0, 0.7529412, 0, 1)
+layout_mode = 0
+offset_left = 482.0
+offset_top = 65.0
+offset_right = 559.0
+offset_bottom = 96.0
+scale = Vector2(13.15253, 6.738362)
+text = "materias"
+
+[node name="ProgressButton" type="Button" parent="MainMenu" unique_id=651446322]
+modulate = Color(0.5137255, 0, 1, 1)
+top_level = true
+layout_mode = 0
+offset_left = 1170.0
+offset_top = 591.0
+offset_right = 1824.0
+offset_bottom = 756.0
+theme_override_font_sizes/font_size = 115
+text = "tu progreso"
+
+[node name="SubjectsMenu" type="Control" parent="." unique_id=831628146]
+layout_mode = 1
+anchor_left = -0.24900001
+offset_left = 31.340012
+offset_right = 40.0
+offset_bottom = 80.0
+
+[node name="SubjectsTitle" type="Label" parent="SubjectsMenu" unique_id=883668730]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 748.0
+offset_right = 815.0
+offset_bottom = 771.0
+scale = Vector2(5.2651377, 8.602151)
+text = "Una academia para aprender programación y crear videojuegos"
+
+[node name="LessonButton" type="Button" parent="SubjectsMenu" unique_id=1900521469]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TeacherButton" type="Button" parent="SubjectsMenu" unique_id=1295168758]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="BackButton" type="Button" parent="SubjectsMenu" unique_id=639907460]
+layout_mode = 0
+offset_left = -88.0
+offset_top = 805.0
+offset_right = 417.0
+offset_bottom = 813.0
+
+[node name="LessonMenu" type="Control" parent="." unique_id=70404440]
+anchors_preset = 0
+offset_left = -158.0
+offset_top = 79.0
+offset_right = -118.0
+offset_bottom = 274.0
+
+[node name="LessonTitle" type="Label" parent="LessonMenu" unique_id=1826069456]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="BackButton" type="Button" parent="LessonMenu" unique_id=1931599434]
+layout_mode = 0
+offset_left = -88.0
+offset_top = 805.0
+offset_right = 417.0
+offset_bottom = 813.0
+
+[node name="TeacherMenu" type="Control" parent="." unique_id=1722289538]
+layout_mode = 1
+anchor_left = -0.26000002
+anchor_top = -0.462
+anchor_right = -0.26000002
+anchor_bottom = -0.462
+offset_left = 172.6
+offset_top = -46.336
+offset_right = 212.6
+offset_bottom = 85.664
+
+[node name="TeacherTitle" type="Label" parent="TeacherMenu" unique_id=153117025]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="BackButton" type="Button" parent="TeacherMenu" unique_id=1746879597]
+layout_mode = 0
+offset_left = -88.0
+offset_top = 805.0
+offset_right = 417.0
+offset_bottom = 813.0
