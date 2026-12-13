@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d1pu0qpq46gor"]
 
-[ext_resource type="Script" uid="uid://4fpkcjqdluhi" path="res://menu_prindcipal_.gd" id="1_nh04v"]
+[ext_resource type="Script" uid="uid://4fpkcjqdluhi" path="res://scripts/menu_principal.gd" id="1_i85hu"]
 
 [node name="main" type="Control" unique_id=1225840854]
 layout_mode = 3
@@ -9,7 +9,7 @@ offset_left = 12.0
 offset_top = 235.0
 offset_right = 672.0
 offset_bottom = 507.0
-script = ExtResource("1_nh04v")
+script = ExtResource("1_i85hu")
 metadata/_edit_horizontal_guides_ = [-353.0]
 
 [node name="Background" type="ColorRect" parent="." unique_id=1059850663]
